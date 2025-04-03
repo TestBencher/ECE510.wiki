@@ -11,6 +11,10 @@ LLM (DeepSeek).
 Verilog simulator (EDA playground).
 
 
+Prompts used : [Prompts.txt](https://github.com/user-attachments/files/19593461/Prompts.txt)
+
+
+
 
 
 
