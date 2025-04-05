@@ -16,7 +16,17 @@ Problems I encountered : 1. The main issue was that, even though I was able to c
 
 Challenge 5
 
- 
+Objective: Pick 3 different Python programs/workloads and compile the code into Python Bytecode.
+
+Tools used:
+
+LLM (DeepSeek).
+
+IDE (VSCode).
+
+Prompts given: 
+
+Problems I encountered : 1. I had issues with the python file path in VS code and DeepSeek was not really useful in resolving that issue for me. I had to use google and Reddit to solve the file path issue. Though, I was previously able to run python programs, When I created new folder and new files for this challenge, I was unable to compile them. I, overcame this issue by removing the alias file names for python, that is usually downloaded from microsoft store, in the apps and features in settings and reinstall python from python.org.
 
 
 
