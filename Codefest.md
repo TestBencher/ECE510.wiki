@@ -15,4 +15,4 @@ Pick 3 different Python programs/workloads and compile the code into Python Byte
 [matrix_mult_bytecode.txt](https://github.com/user-attachments/files/19593401/matrix_mult_bytecode.txt)
 [tsp_bytecode.txt](https://github.com/user-attachments/files/19593414/tsp_bytecode.txt)
 
-The programs I chose are Matrix Multiplication, Travelling salesman Problem and Convolutional Neural Network and above are the byte codes in .txt format. 
+The programs chosen were Matrix Multiplication, Travelling salesman Problem and Convolutional Neural Network and above are the byte codes in .txt format. 
