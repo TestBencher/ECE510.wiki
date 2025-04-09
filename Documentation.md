@@ -31,6 +31,15 @@ Problems I encountered : 1. I had issues with the python file path in VS code an
 Learning Outcomes: 1. Learnt how to read and understand Bytecode 2. Stack based Virtual machine 3. Recognize where bottlenecks arise. 4. Data parallelism. 5. Python Scripting. 
 
 
+Challenge 9
+
+Objective: Multimodal Sensor Fusion with Temporal Reasoning - Trying to gather information from multiple sensors and make sense of the information over time to understand the environment, infer hidden variables or make decisions. 
+
+
+
+
+
+
 
 
 
