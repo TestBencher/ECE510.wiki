@@ -1,5 +1,9 @@
 Progress/Documentation of ECE510 Coursework!
+Challenge 1
 
+Objective: Read the "Beyond CMOS" 2023 update roadmap
+
+Learning Outcomes: Day1: 
 Challenge 4
 
 Objective: Reproduce the Johns Hopkins paper’s workflow using an LLM (using DeepSeek).
