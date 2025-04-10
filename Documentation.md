@@ -1,9 +1,29 @@
 Progress/Documentation of ECE510 Coursework!
+
 Challenge 1
 
 Objective: Read the "Beyond CMOS" 2023 update roadmap
 
-Learning Outcomes: Day1: 
+Learning Outcomes: Updated in Weekly challenges Section!!
+
+Challenge 2 
+
+Objective: Read the "Introduction to Focus Issue: Intrinsic and Designed Computation: Information Processing in Dynamical Systems—Beyond the Digital Hegemony" paper 
+
+Learning Outcomes: 
+
+Challenge 3
+
+Objective: Identify a physical system that solves differential equations
+inherently, through its physical properties, without executing instructions as a traditional processor does. 
+
+Tools used : 
+
+LLM (DeepSeek and ChatGpt)
+
+Learning Outcomes: 
+
+
 Challenge 4
 
 Objective: Reproduce the Johns Hopkins paper’s workflow using an LLM (using DeepSeek).
