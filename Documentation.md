@@ -90,6 +90,18 @@ Learning Outcomes:
 5. Python Scripting. 
 _________________________________________________________________________________________________________________________________________________________
 
+Challenge 6
+
+Objective : To implement a simple perceptron with two inputs and train it to perform NAND and XOR operations.
+
+Tools used : 
+
+LLM (DeepSeek).
+
+IDE (VSCode). 
+
+Prompts given : 
+
 Challenge 9
 
 Objective: Multimodal Sensor Fusion with Temporal Reasoning - Trying to gather information from multiple sensors and make sense of the information over time to understand the environment, infer hidden variables or make decisions. 
