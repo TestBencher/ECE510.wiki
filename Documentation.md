@@ -1,21 +1,35 @@
 Progress/Documentation of ECE510 Coursework!
+_________________________________________________________________________________________________________________________________________________________
 
-Challenge 1
+Challenge 1: Beyond CMOS 2023 
 
-Objective: Read the "Beyond CMOS" 2023 update roadmap
+Objective: Read/Skim the research paper and get an idea on the latest trends and options being explored in the Semiconductor industries. 
 
-Learning Outcomes: Updated in Weekly challenges Section!!
+Learning Outcomes :
+
+1. Current Challenges in Semi-conductor Industry. 
+2. Charge-Based Devices- Ferro-electric FETs (FeFETs), Negative Capacitance FETs (NCFETs), Tunnel FETs (TFETs). 
+3. Spintronic-Magnetic Devcies - Spin-Transfer Torque (STT) and Spin-Orbit Torque (SOT) MRAM, All-Spin Logic (ASL), SKyrmion-based Devices. 
+4. Neuromorphic & Brain-Inspired Computing - Memristors (RRAM, PCM, CBRAM), Ferroelectric Synaptic Transistors.
+5. Quantum & Cryogenic Devices - Superconducting Electronics (SFQ, RSFQ), Topological Qubits (Majorana Fermions).
+6. 2D Materials & Nanoscale Devices - Transition Metal Dichalcogenides (TMDs), Carbon Nanotube FETs (CNFETs), Graphene Nanoribbon Transistors.
+7. Optical & Plasmonic Computing - Silicon Photonics, Plasmonic Logic.
+8. Molecular & Chemical Computing - Molecular Electronics, DNA & Biochemical Computing.
+
+Key Points: 1. Areas being explored - Logic, Memory, Architecture, Neuromorphic and Quantum application. 
+            2. No single replacement for CMOS yet. 
+_________________________________________________________________________________________________________________________________________________________
 
 Challenge 2 
 
 Objective: Read the "Introduction to Focus Issue: Intrinsic and Designed Computation: Information Processing in Dynamical Systems—Beyond the Digital Hegemony" paper 
 
 Learning Outcomes: 
+_________________________________________________________________________________________________________________________________________________________
 
 Challenge 3
 
-Objective: Identify a physical system that solves differential equations
-inherently, through its physical properties, without executing instructions as a traditional processor does. 
+Objective: Identify a physical system that solves differential equations inherently, through its physical properties, without executing instructions as a traditional processor does. 
 
 Tools used : 
 
@@ -29,8 +43,13 @@ Graphs : [Graphs.pdf](https://github.com/user-attachments/files/19699009/Graphs.
 
 Problems I encountered : I did not have any trouble with the challenge.
 
-Learning Outcomes : 1. Analog Computing, 2. Electrical Analog Computers (RC/RLC circuits), 3. Mechanical Systems (Mass-Spring Damper), 4. LTSPice.
+Learning Outcomes : 
 
+1. Analog Computing
+2. Electrical Analog Computers (RC/RLC circuits)
+3. Mechanical Systems (Mass-Spring Damper)
+4. LTSPice
+_________________________________________________________________________________________________________________________________________________________
 
 Challenge 4
 
@@ -47,6 +66,7 @@ Prompts given : [Prompts.txt](https://github.com/user-attachments/files/19593461
 Problems I encountered : 1. The main issue was that, even though I was able to compile the codes and test them, I did not have enough knowledge to understand what the output was supposed to be and as such I could only depend on the "expected output" from DeepSeek. 
 
 Learning Outcomes : I am not sure I learnt much in this challenge.
+_________________________________________________________________________________________________________________________________________________________
 
 Challenge 5
 
@@ -62,8 +82,13 @@ Prompts given: [Prompts.txt](https://github.com/user-attachments/files/19618008/
 
 Problems I encountered : 1. I had issues with the python file path in VS code and DeepSeek was not really useful in resolving that issue for me. I had to use google and Reddit to solve the file path issue. Though, I was previously able to run python programs, When I created new folder and new files for this challenge, I was unable to compile them. I, overcame this issue by removing the alias file names for python, that is usually downloaded from microsoft store, in the apps and features in settings and reinstall python from python.org.
 
-Learning Outcomes: 1. Learnt how to read and understand Bytecode 2. Stack based Virtual machine 3. Recognize where bottlenecks arise. 4. Data parallelism. 5. Python Scripting. 
-
+Learning Outcomes: 
+1. Learnt how to read and understand Bytecode 
+2. Stack based Virtual machine 
+3. Recognize where bottlenecks arise. 
+4. Data parallelism. 
+5. Python Scripting. 
+_________________________________________________________________________________________________________________________________________________________
 
 Challenge 9
 
