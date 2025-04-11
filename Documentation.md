@@ -21,7 +21,15 @@ Tools used :
 
 LLM (DeepSeek and ChatGpt)
 
-Learning Outcomes: 
+Simulator : (LTSpice)
+
+Prompts given : [Prompts.txt](https://github.com/user-attachments/files/19699004/Prompts.txt)
+
+Graphs : [Graphs.pdf](https://github.com/user-attachments/files/19699009/Graphs.pdf)
+
+Problems I encountered : I did not have any trouble with the challenge.
+
+Learning Outcomes : 1. Analog Computing, 2. Electrical Analog Computers (RC/RLC circuits), 3. Mechanical Systems (Mass-Spring Damper), 4. LTSPice.
 
 
 Challenge 4
@@ -37,6 +45,8 @@ Verilog simulator (EDA playground).
 Prompts given : [Prompts.txt](https://github.com/user-attachments/files/19593461/Prompts.txt)
 
 Problems I encountered : 1. The main issue was that, even though I was able to compile the codes and test them, I did not have enough knowledge to understand what the output was supposed to be and as such I could only depend on the "expected output" from DeepSeek. 
+
+Learning Outcomes : I am not sure I learnt much in this challenge.
 
 Challenge 5
 
