@@ -16,3 +16,20 @@ Pick 3 different Python programs/workloads and compile the code into Python Byte
 [tsp_bytecode.txt](https://github.com/user-attachments/files/19593414/tsp_bytecode.txt)
 
 The programs chosen were Matrix Multiplication, Travelling salesman Problem and Convolutional Neural Network and above are the byte codes in .txt format. 
+
+Challenge 6!
+
+Implement a simple perceptron with two inputs and train it to perform NAND and XOR operations. 
+
+NAND gate : [Perceptron_NAND.txt](https://github.com/user-attachments/files/19746108/Perceptron_NAND.txt)
+
+XOR gate :  [Perceptron_XOR.txt](https://github.com/user-attachments/files/19746131/Perceptron_XOR.txt)
+
+Challenge 7!
+
+Plot the results above results as a graph. 
+
+NAND gate : ![nand_mlp_decision_boundary](https://github.com/user-attachments/assets/1742f667-e726-4e5b-babd-8fc8f5afc289)
+
+XOR gate : ![xor_mlp_decision_boundary](https://github.com/user-attachments/assets/4dd1d5d9-12c3-4de0-8e76-9233fc93d343)
+
