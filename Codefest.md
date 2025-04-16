@@ -29,8 +29,11 @@ Challenge 7!
 
 Plot the results above results as a graph. 
 
-NAND gate : ![nand_mlp_decision_boundary](https://github.com/user-attachments/assets/1742f667-e726-4e5b-babd-8fc8f5afc289)
+NAND gate : 
+![nand_mlp_decision_boundary](https://github.com/user-attachments/assets/1742f667-e726-4e5b-babd-8fc8f5afc289)
 
-XOR gate : ![xor_mlp_decision_boundary](https://github.com/user-attachments/assets/4dd1d5d9-12c3-4de0-8e76-9233fc93d343)
+XOR gate : 
+![xor_mlp_decision_boundary](https://github.com/user-attachments/assets/4dd1d5d9-12c3-4de0-8e76-9233fc93d343)
 
-Multi-perceptron Logic : ![multi_gate_perceptron](https://github.com/user-attachments/assets/a0a45a9a-344d-4578-a788-b435b2125628)
+Multi-perceptron Logic : 
+![multi_gate_perceptron](https://github.com/user-attachments/assets/a0a45a9a-344d-4578-a788-b435b2125628)
