@@ -100,7 +100,15 @@ LLM (DeepSeek).
 
 IDE (VSCode). 
 
-Prompts given : 
+Prompts given : [Prompts.txt](https://github.com/user-attachments/files/19785111/Prompts.txt)
+
+Problems I encountered : 1. I did not have any problems with this challenge. 
+
+Learning Outcomes : 
+1. Sigmoid Function
+2. Perceptron Basics including Perceptron Learning Rule
+3. Hidden Layers
+4. Propagation 
 
 Challenge 9
 
