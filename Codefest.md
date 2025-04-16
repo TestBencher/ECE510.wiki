@@ -33,4 +33,4 @@ NAND gate : ![nand_mlp_decision_boundary](https://github.com/user-attachments/as
 
 XOR gate : ![xor_mlp_decision_boundary](https://github.com/user-attachments/assets/4dd1d5d9-12c3-4de0-8e76-9233fc93d343)
 
-Multi-perceptron Logic : ![multi_gate_perceptron](https://github.com/user-attachments/assets/71683e39-f40a-4cd6-bafe-aeb9a48e90ee)
+Multi-perceptron Logic : ![multi_gate_perceptron](https://github.com/user-attachments/assets/a0a45a9a-344d-4578-a788-b435b2125628)
