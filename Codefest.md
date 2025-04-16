@@ -27,7 +27,7 @@ XOR gate :  [Perceptron_XOR.txt](https://github.com/user-attachments/files/19746
 
 Challenge 7!
 
-Plot the results above results as a graph. 
+Plot the above results as a graph. 
 
 NAND gate : 
 ![nand_mlp_decision_boundary](https://github.com/user-attachments/assets/1742f667-e726-4e5b-babd-8fc8f5afc289)
@@ -35,5 +35,10 @@ NAND gate :
 XOR gate : 
 ![xor_mlp_decision_boundary](https://github.com/user-attachments/assets/4dd1d5d9-12c3-4de0-8e76-9233fc93d343)
 
-Multi-perceptron Logic : 
-![multi_gate_perceptron](https://github.com/user-attachments/assets/a0a45a9a-344d-4578-a788-b435b2125628)
+Challenge 8!
+
+1. Implement a multi-layer feed-forward perceptron network. The network should have two input neurons, two hidden neurons, and one output neuron.
+2. Implement the backpropagation algorithm to train your network to solve the XOR logical function.
+
+MLP : ![mlp_5gates](https://github.com/user-attachments/assets/521b0a40-5afa-4238-98da-15e682155ea5)
+
