@@ -114,7 +114,10 @@ Challenge 9
 
 Objective: Multimodal Sensor Fusion with Temporal Reasoning - Trying to gather information from multiple sensors and make sense of the information over time to understand the environment, infer hidden variables or make decisions. 
 
-
+Steps taken till now (last updated: 23/04/25) : 
+1. I can now differentiate between shapes: circle, square, triangle, plus and X. 
+2. I can display the output on LEDs and 7-segment display(though not accurately, the 7-segment wiring might be reversed, I haven't figured it out yet)
+3. I am using the Switches on the FPGA to switch between the different shapes though the shapes are hard coded right now. 
 
 
 
