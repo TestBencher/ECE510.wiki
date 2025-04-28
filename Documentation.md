@@ -119,6 +119,33 @@ Steps taken till now (last updated: 23/04/25) :
 2. I can display the output on LEDs and 7-segment display(though not accurately, the 7-segment wiring might be reversed, I haven't figured it out yet)
 3. I am using the Switches on the FPGA to switch between the different shapes though the shapes are hard coded right now. 
 
+_________________________________________________________________________________________________________________________________________________________
+
+Challenge 10
+
+Objective : To Learn about the bottlenecks in the frozen lake code [ https://github.com/ronanmmurphy/Q-Learning-Algorithm ]
+
+Tools Used : 
+
+LLM (ChatGpt).
+
+IDE (VSCode).
+
+Prompts given : [Prompts.txt](https://github.com/user-attachments/files/19946062/Prompts.txt)
+
+Step by Step on how I approached and learnt the Problem : [Challenge10.docx](https://github.com/user-attachments/files/19946084/Challenge10.docx)
+
+Problems I encountered : 1. The main problem was the steep learning curve in this challenge. I had to research quite a bit and watch more than a few youtube videos to get a decent enough idea on the Q-learning algorithm and how it was different from traditional algorithms and why it was being used to solve the Frozen lake problem. 2. Another problem that I cannot "solve" is the testing of the system verilog code. Though I am able to understand the solution logically, there simply is no way to implement it and as such I felt it was just theoretical and I wasn't too sure how much of difference would be achieved in the speedup. 
+
+Learning Outcomes : 
+1. Q-Learning Algorthm
+2. Setting up gymnasium and pygame environment
+3. Bottlenecks in computational heavy algorithms.
+_________________________________________________________________________________________________________________________________________________________
+
+Challenge 11
+
+
 
 
 
