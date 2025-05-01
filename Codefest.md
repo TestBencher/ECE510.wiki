@@ -42,3 +42,21 @@ Challenge 8!
 
 MLP : ![mlp_5gates](https://github.com/user-attachments/assets/521b0a40-5afa-4238-98da-15e682155ea5)
 
+Challenge 9!
+
+
+Challenge 10!
+
+To learn about the “computational bottlenecks” in the frozen laze code. 
+
+[SV Code.txt](https://github.com/user-attachments/files/19996188/SV.Code.txt)
+
+Challenge 11!
+
+To optimize the Frozen Lake code from challenege 10 for a GPU and then compare the pure python code and the GPU optimized code.
+
+[Frozen Lake (CPU).txt](https://github.com/user-attachments/files/19996194/Frozen.Lake.CPU.txt)
+
+[Frozen Lake (GPU).txt](https://github.com/user-attachments/files/19996200/Frozen.Lake.GPU.txt)
+
+
