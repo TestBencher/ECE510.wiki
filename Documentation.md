@@ -161,6 +161,9 @@ Problems I encountered : The main problem was setting up the GPU environment. I 
 
 Learning Outcomes : 
 
+1. CUDA environment
+2. GPU vs CPU (particularly for Frozen lake problem)
+_________________________________________________________________________________________________________________________________________________________
 
 
 
