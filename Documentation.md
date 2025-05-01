@@ -145,6 +145,22 @@ ________________________________________________________________________________
 
 Challenge 11
 
+To optimize the Frozen Lake code from challenege 10 for a GPU and then compare the pure python code and the GPU optimized code.
+
+Tools Used : 
+
+LLM (ChatGpt).
+
+IDE (VSCode).
+
+Prompts given : [Prompts.txt](https://github.com/user-attachments/files/19996298/Prompts.txt)
+
+Step by Step on how I approached and learnt the Problem : [Challenge 11.docx](https://github.com/user-attachments/files/19996317/Challenge.11.docx)
+
+Problems I encountered : The main problem was setting up the GPU environment. I couldn't install all the dependencies on VScode and I had to download the CUDA toolkit from NVIDIA website and even then it was explicitly stated that some of the dependencies would work only on Visual Studio and not on VScode. 
+
+Learning Outcomes : 
+
 
 
 
