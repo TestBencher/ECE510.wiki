@@ -59,4 +59,8 @@ To optimize the Frozen Lake code from challenege 10 for a GPU and then compare t
 
 [Frozen Lake (GPU).txt](https://github.com/user-attachments/files/19996200/Frozen.Lake.GPU.txt)
 
+Challenge 12!
+
+Implement a toy co-design example, such as the Q-value update in hardware.
+
 
