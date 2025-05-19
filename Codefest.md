@@ -63,4 +63,5 @@ Challenge 12!
 
 Implement a toy co-design example, such as the Q-value update in hardware.
 
+[Toy Example.txt](https://github.com/user-attachments/files/20306900/Toy.Example.txt)
 
