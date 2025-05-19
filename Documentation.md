@@ -145,7 +145,7 @@ ________________________________________________________________________________
 
 Challenge 11
 
-To optimize the Frozen Lake code from challenege 10 for a GPU and then compare the pure python code and the GPU optimized code.
+Objective : To optimize the Frozen Lake code from challenege 10 for a GPU and then compare the pure python code and the GPU optimized code.
 
 Tools Used : 
 
@@ -165,6 +165,26 @@ Learning Outcomes :
 2. GPU vs CPU (particularly for Frozen lake problem)
 _________________________________________________________________________________________________________________________________________________________
 
+Challenge 12
+
+Objective : 1.Benchmark your existing code. 2.Decide what part should go to hardware (HW), what stays in software (SW). 3.Do a rough estimate: Is HW acceleration worth it? 4.Pick a Python-based HW design tool (e.g., PyMTL, PyRTL, MyHDL, etc.). 5.Implement a toy co-design example, such as the Q-value update in hardware. 
+
+Tools Used : 
+
+LLM (ChatGpt).
+
+IDE (VSCode).
+
+Prompts given : [Prompts.txt](https://github.com/user-attachments/files/20306512/Prompts.txt)
+
+Step by Step on how I approached and learnt the Problem : [Challenge 12.docx](https://github.com/user-attachments/files/20306517/Challenge.12.docx)
+
+Problems I encountered : I did not encounter any significant problem in this challenge.
+
+Learning Outcomes : 
+
+1. Hardware - Software acceleration tradeoffs
+2. Timing analysis - when and why to offload software logic to hardware. 
 
 
 
