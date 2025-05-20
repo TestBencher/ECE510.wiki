@@ -79,4 +79,14 @@ Challenge 13!
 ![saxpy_benchmark_plot](https://github.com/user-attachments/assets/2e6a1b35-8d75-4413-9b31-ad1a571993ea)
 ![saxpy_detailed_plot](https://github.com/user-attachments/assets/e777db79-6ac2-43b0-b71f-5d4c71ef9aeb)
 
+Challenge 14!
+
+Write a CUDA kernel that computes the Fibonacci sequence for N numbers (e.g., N = 220 )
+Compare a simple sequential implementation with your CUDA implementation.
+
+[Fibonacci (GPU).txt](https://github.com/user-attachments/files/20348315/Fibonacci.GPU.txt)
+
+[Fibonacci (CPU).txt](https://github.com/user-attachments/files/20348323/Fibonacci.CPU.txt)
+
+
 
