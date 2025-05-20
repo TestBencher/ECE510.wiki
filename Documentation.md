@@ -9,7 +9,7 @@ Learning Outcomes :
 
 1. Current Challenges in Semi-conductor Industry. 
 2. Charge-Based Devices- Ferro-electric FETs (FeFETs), Negative Capacitance FETs (NCFETs), Tunnel FETs (TFETs). 
-3. Spintronic-Magnetic Devcies - Spin-Transfer Torque (STT) and Spin-Orbit Torque (SOT) MRAM, All-Spin Logic (ASL), SKyrmion-based Devices. 
+3. Spintronic-Magnetic Devices - Spin-Transfer Torque (STT) and Spin-Orbit Torque (SOT) MRAM, All-Spin Logic (ASL), SKyrmion-based Devices. 
 4. Neuromorphic & Brain-Inspired Computing - Memristors (RRAM, PCM, CBRAM), Ferroelectric Synaptic Transistors.
 5. Quantum & Cryogenic Devices - Superconducting Electronics (SFQ, RSFQ), Topological Qubits (Majorana Fermions).
 6. 2D Materials & Nanoscale Devices - Transition Metal Dichalcogenides (TMDs), Carbon Nanotube FETs (CNFETs), Graphene Nanoribbon Transistors.
@@ -138,14 +138,14 @@ Step by Step on how I approached and learnt the Problem : [Challenge10.docx](htt
 Problems I encountered : 1. The main problem was the steep learning curve in this challenge. I had to research quite a bit and watch more than a few youtube videos to get a decent enough idea on the Q-learning algorithm and how it was different from traditional algorithms and why it was being used to solve the Frozen lake problem. 2. Another problem that I cannot "solve" is the testing of the system verilog code. Though I am able to understand the solution logically, there simply is no way to implement it and as such I felt it was just theoretical and I wasn't too sure how much of difference would be achieved in the speedup. 
 
 Learning Outcomes : 
-1. Q-Learning Algorthm
+1. Q-Learning Algorithm
 2. Setting up gymnasium and pygame environment
 3. Bottlenecks in computational heavy algorithms.
 _________________________________________________________________________________________________________________________________________________________
 
 Challenge 11
 
-Objective : To optimize the Frozen Lake code from challenege 10 for a GPU and then compare the pure python code and the GPU optimized code.
+Objective : To optimize the Frozen Lake code from challenge 10 for a GPU and then compare the pure python code and the GPU optimized code.
 
 Tools Used : 
 
@@ -209,6 +209,25 @@ Learning Outcomes :
 4. Visualizing performance trends helps in identifying scaling bottlenecks.
 _________________________________________________________________________________________________________________________________________________________
 
+Challenge 14
 
+Objective : Write a CUDA kernel that computes the Fibonacci sequence for N numbers. Compare a simple sequential implementation (c++ code) with the CUDA implementation.
+
+Tools Used : 
+
+LLM (ChatGpt).
+
+IDE (VSCode) , (Visual Studio)
+
+Prompts given : [Prompts.txt](https://github.com/user-attachments/files/20347838/Prompts.txt)
+
+Problems I encountered : I did not have any problem with this challenge.
+
+Learning Outcomes : 
+1. GPU is not always faster -> Depends on the problem's parallelism.
+2. Recurrence relations are often not data-parallel -> Each output depends on prior results.
+3. CPU cache-friendly loops better here -> Especially with sequential memory access.
+4. Sequential code to GPU -> Evaluate parallel structure and reuse potential.
+_________________________________________________________________________________________________________________________________________________________
 
 
