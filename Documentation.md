@@ -199,6 +199,8 @@ IDE (VSCode) , (Visual Studio)
 
 Prompts given : [Prompts.txt](https://github.com/user-attachments/files/20343472/Prompts.txt)
 
+Step by Step on how I approached and learnt the Problem : [Challenge 13.docx](https://github.com/user-attachments/files/20348107/Challenge.13.docx)
+
 Problems I encountered : CUDA toolkit installation and setting up the CUDA environment was too much trouble especially for VSCode. Even with Visual studio, I had to custom install and manually set the file path and download workloads that were necessary to run the program. Besides this problem, I didn't have much trouble.
 
 Learning Outcomes : 
@@ -220,6 +222,8 @@ LLM (ChatGpt).
 IDE (VSCode) , (Visual Studio)
 
 Prompts given : [Prompts.txt](https://github.com/user-attachments/files/20347838/Prompts.txt)
+
+Step by Step on how I approached and learnt the Problem : [Challenge 14.docx](https://github.com/user-attachments/files/20348243/Challenge.14.docx)
 
 Problems I encountered : I did not have any problem with this challenge.
 
