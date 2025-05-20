@@ -197,7 +197,18 @@ LLM (ChatGpt).
 
 IDE (VSCode) , (Visual Studio)
 
-Prompts given : 
+Prompts given : [Prompts.txt](https://github.com/user-attachments/files/20343472/Prompts.txt)
+
+Problems I encountered : CUDA toolkit installation and setting up the CUDA environment was too much trouble especially for VSCode. Even with Visual studio, I had to custom install and manually set the file path and download workloads that were necessary to run the program. Besides this problem, I didn't have much trouble.
+
+Learning Outcomes : 
+
+1. CUDA kernel performance is highly sensitive to problem size.
+2. Memory transfer cost often dominates total runtime for large vectors.
+3. Using CUDA events gives accurate profiling of GPU kernels.
+4. Visualizing performance trends helps in identifying scaling bottlenecks.
+_________________________________________________________________________________________________________________________________________________________
+
 
 
 
