@@ -185,11 +185,19 @@ Learning Outcomes :
 
 1. Hardware - Software acceleration tradeoffs
 2. Timing analysis - when and why to offload software logic to hardware. 
+_________________________________________________________________________________________________________________________________________________________
 
+Challenge 13
 
+Objective : 1.Set up a CUDA development environment 2.Modify and profile an existing SAXPY kernel 3.Visualize performance vs. problem size 4. Understand the impact of data size scaling on GPU compute
 
+Tools Used : 
 
+LLM (ChatGpt).
 
+IDE (VSCode) , (Visual Studio)
+
+Prompts given : 
 
 
 
