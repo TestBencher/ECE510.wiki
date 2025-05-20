@@ -67,9 +67,12 @@ Implement a toy co-design example, such as the Q-value update in hardware.
 
 Challenge 13!
 
-1.Set up a CUDA development environment
-2.Modify and profile an existing SAXPY kernel
-3.Visualize performance vs. problem size
+[SAXPY CUDA code.txt](https://github.com/user-attachments/files/20343882/SAXPY.CUDA.code.txt)
+[Graph Plot.txt](https://github.com/user-attachments/files/20343921/Graph.Plot.txt)
+
+1. Set up a CUDA development environment
+2. Modify and profile an existing SAXPY kernel
+3. Visualize performance vs. problem size
 4. Understand the impact of data size scaling on GPU compute
 
 ![saxpy_benchmark_plot](https://github.com/user-attachments/assets/2e6a1b35-8d75-4413-9b31-ad1a571993ea)
