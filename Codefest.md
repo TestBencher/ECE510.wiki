@@ -68,6 +68,7 @@ Implement a toy co-design example, such as the Q-value update in hardware.
 Challenge 13!
 
 [SAXPY CUDA code.txt](https://github.com/user-attachments/files/20343882/SAXPY.CUDA.code.txt)
+
 [Graph Plot.txt](https://github.com/user-attachments/files/20343921/Graph.Plot.txt)
 
 1. Set up a CUDA development environment
