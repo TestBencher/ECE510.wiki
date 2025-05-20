@@ -67,5 +67,7 @@ Implement a toy co-design example, such as the Q-value update in hardware.
 
 Challenge 13
 ![saxpy_benchmark_plot](https://github.com/user-attachments/assets/2e6a1b35-8d75-4413-9b31-ad1a571993ea)
-!
+
+![saxpy_detailed_plot](https://github.com/user-attachments/assets/e777db79-6ac2-43b0-b71f-5d4c71ef9aeb)
+
 
