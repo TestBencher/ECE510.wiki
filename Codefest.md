@@ -88,5 +88,21 @@ Compare a simple sequential implementation with your CUDA implementation.
 
 [Fibonacci (CPU).txt](https://github.com/user-attachments/files/20348323/Fibonacci.CPU.txt)
 
+Challenge 15!
+
+Implement and simulate a hardware module in Verilog that performs a core computation from previous challenges - I have chosen the Q update Logic.
+
+[PyRTL code.txt](https://github.com/user-attachments/files/20376038/PyRTL.code.txt)
+
+The above code is for generating a verilog module that can be used for testing and simulation. 
+
+[Verilog Module.txt](https://github.com/user-attachments/files/20376146/Verilog.Module.txt)
+
+The above code is the generated verilog module. 
+
+[Testbench.txt](https://github.com/user-attachments/files/20376152/Testbench.txt)
+
+The above code is the testbench for the 
+
 
 
