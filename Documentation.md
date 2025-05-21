@@ -251,7 +251,9 @@ Step by Step on how I approached and learnt the Problem : [Challenge 15.docx](ht
 Learning Outcomes : 
 
 1.HDL synthesis from PyRTL -> Exported and understood how to map Python logic to Verilog
+
 2.Fixed-point reasoning -> Balanced precision vs. hardware simplicity
+
 3.Simulation in EDA Playground -> Wrote a working testbench and validated output
 _________________________________________________________________________________________________________________________________________________________
 
