@@ -234,4 +234,29 @@ Learning Outcomes :
 4. Sequential code to GPU -> Evaluate parallel structure and reuse potential.
 _________________________________________________________________________________________________________________________________________________________
 
+Challenge 15
+
+Objective :  Implement and simulate a hardware module in Verilog that performs a core computation from previous challenges - I have chosen the Q update Logic.
+
+Tools Used : 
+
+LLM (ChatGpt).
+
+IDE (VSCode) , EDA Playground (Online)
+
+Prompts given : [Prompts.txt](https://github.com/user-attachments/files/20375919/Prompts.txt)
+
+Step by Step on how I approached and learnt the Problem : [Challenge 15.docx](https://github.com/user-attachments/files/20375922/Challenge.15.docx)
+
+Learning Outcomes : 
+
+1.HDL synthesis from PyRTL -> Exported and understood how to map Python logic to Verilog
+2.Fixed-point reasoning -> Balanced precision vs. hardware simplicity
+3.Simulation in EDA Playground -> Wrote a working testbench and validated output
+_________________________________________________________________________________________________________________________________________________________
+
+
+
+
+
 
