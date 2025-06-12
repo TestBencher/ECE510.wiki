@@ -114,6 +114,8 @@ Test 1 : Simpler Kernels and Less Batch size codes :
 
 [Cuda benchmark code.txt](https://github.com/user-attachments/files/20716432/Cuda.benchmark.code.txt)
 
+The above codes uses : Input: 4 features, Hidden layer: 5 neurons (ReLU activation), Output layer: 1 neuron. The batch size is [10, 100, 1000, 5000, 10000]
+
 Graph : 
 
 ![Smaller Kernels](https://github.com/user-attachments/assets/171ed6b1-8b04-4bc7-9976-32d1e8896848)
@@ -123,6 +125,8 @@ Test 2 : Larger batch sizes and deeper network :
 [Pytorch Larger  kernel.txt](https://github.com/user-attachments/files/20716808/Pytorch.Larger.kernel.txt)
 
 [CUDA Larger  kernel.txt](https://github.com/user-attachments/files/20716814/CUDA.Larger.kernel.txt)
+
+The above code uses : Input: 4 features, Hidden layer: 5 neurons (ReLU activation), Output layer: 1 neuron. The batch size however is [10000, 50000, 100000, 200000]
 
 Graph : 
 
