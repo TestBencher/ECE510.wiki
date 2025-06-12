@@ -104,5 +104,31 @@ The above code is the generated verilog module.
 
 The above code is the testbench for the 
 
+Challenge 16!
+
+Benchmark a  feedforward neural network (FFNN) implemented in: 1.Raw CUDA (via Numba in Python) 2.PyTorch (with CUDA backend). Then compare performance across varying input sizes.
+
+Test 1 : Simpler Kernels and Less Batch size codes : 
+
+[Pytorch benchmark code.txt](https://github.com/user-attachments/files/20716406/Pytorch.benchmark.code.txt)
+
+[Cuda benchmark code.txt](https://github.com/user-attachments/files/20716432/Cuda.benchmark.code.txt)
+
+Graph : 
+
+![Smaller Kernels](https://github.com/user-attachments/assets/171ed6b1-8b04-4bc7-9976-32d1e8896848)
+
+Test 2 : Larger batch sizes and deeper network : 
+
+[Pytorch Larger  kernel.txt](https://github.com/user-attachments/files/20716808/Pytorch.Larger.kernel.txt)
+
+[CUDA Larger  kernel.txt](https://github.com/user-attachments/files/20716814/CUDA.Larger.kernel.txt)
+
+Graph : 
+
+![Larger Batch Size and Deeper Network](https://github.com/user-attachments/assets/553a35ce-f865-469d-a968-d5ce1bb85566)
+
+
+
 
 
