@@ -126,7 +126,7 @@ Test 2 : Larger batch sizes and deeper network :
 
 [CUDA Larger  kernel.txt](https://github.com/user-attachments/files/20716814/CUDA.Larger.kernel.txt)
 
-The above code uses : Input: 4 features, Hidden layer: 5 neurons (ReLU activation), Output layer: 1 neuron. The batch size however is [10000, 50000, 100000, 200000]
+The above codes uses : Input: 4 features, Hidden layer: 5 neurons (ReLU activation), Output layer: 1 neuron. The batch size however is [10000, 50000, 100000, 200000]
 
 Graph : 
 
