@@ -269,9 +269,27 @@ IDE : (VSCode).
 
 Prompts given : [Prompts.txt](https://github.com/user-attachments/files/20716160/Prompts.txt)
 
-Step by Step on how I approached and learnt the Problem : 
+Step by Step on how I approached and learnt the Problem : [Challenge 16.docx](https://github.com/user-attachments/files/20716896/Challenge.16.docx)
 
 Learning Outcomes : 
+
+Accuracy & Timing Comparison
+
+Test Case 1 : 
+
+Raw CUDA was slightly faster for this tiny network because it has : No memory safety, no autograd, Zero allocation overhead
+
+PyTorch introduces slight overhead due to:
+
+Autograd tracking (even if unused), Memory management, abstraction layers.
+
+Test Case 2 : 
+
+PyTorch was Faster because : Larger networks (more neurons/layers), Larger batch sizes (amortizes overhead), More complex ops (benefits from fused kernels / cuBLAS/cuDNN), Mixed precision (using float16 on newer GPUs). 
+
+
+
+
 
 
 
