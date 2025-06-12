@@ -257,6 +257,23 @@ Learning Outcomes :
 3.Simulation in EDA Playground -> Wrote a working testbench and validated output
 _________________________________________________________________________________________________________________________________________________________
 
+Challenge 16
+
+Objective : Benchmark a  feedforward neural network (FFNN) implemented in: 1.Raw CUDA (via Numba in Python) 2.PyTorch (with CUDA backend).Then compare performance across varying input sizes.
+
+Tools Used : 
+
+LLM (ChatGpt).
+
+IDE : (VSCode). 
+
+Prompts given : [Prompts.txt](https://github.com/user-attachments/files/20716160/Prompts.txt)
+
+Step by Step on how I approached and learnt the Problem : 
+
+Learning Outcomes : 
+
+
 
 
 
