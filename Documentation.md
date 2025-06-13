@@ -311,6 +311,40 @@ Learning Outcomes :
 3. Python’s sorted() is vastly superior in both time complexity and practical performance.
 _________________________________________________________________________________________________________________________________________________________
 
+Challenge 18 
+
+Objective : Transform a high-level HW design (from Challenge #15) into a physical FPGA design using Vivado, and estimate its throughput.
+
+Tools Used : 
+
+LLM (ChatGpt).
+
+IDE : (Vivado). 
+
+Prompts given : [Prompts.txt](https://github.com/user-attachments/files/20720979/Prompts.txt)
+
+Step by Step on how I approached and learnt the Problem : [Challenge 18.docx](https://github.com/user-attachments/files/20720989/Challenge.18.docx)
+
+Learning Outcomes : 
+
+1. Translated a high-level PyRTL hardware design into Verilog for FPGA synthesis.
+
+2. Used Vivado to:
+
+    a. Set up a project targeting a specific FPGA (Artix-7)
+
+    b. Add RTL and testbench files
+
+    c. Run behavioral simulation and verify functional correctness
+
+    d. Analyze signal transitions in the waveform viewer
+
+    e. Created a timing constraint (XDC file) to define a 100 MHz clock, enabling proper synthesis and timing analysis.
+
+3. Verified design correctness numerically, confirming that the q_update module outputs the expected Q-learning result using fixed-point arithmetic.
+
+4. Estimated the throughput of my hardware accelerator using Fmax and operations-per-cycle metrics.
+_________________________________________________________________________________________________________________________________________________________
 
 
 
