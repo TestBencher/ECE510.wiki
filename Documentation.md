@@ -286,6 +286,32 @@ Autograd tracking (even if unused), Memory management, abstraction layers.
 Test Case 2 : 
 
 PyTorch was Faster because : Larger networks (more neurons/layers), Larger batch sizes (amortizes overhead), More complex ops (benefits from fused kernels / cuBLAS/cuDNN), Mixed precision (using float16 on newer GPUs). 
+_________________________________________________________________________________________________________________________________________________________
+
+Challenge 17 
+
+Objective : Implement and benchmark Bubble Sort on a Systolic Array, and analyze performance vs input size. 
+
+Tools Used : 
+
+LLM (ChatGpt).
+
+IDE : (VSCode). 
+
+Prompts given : [Prompts.txt](https://github.com/user-attachments/files/20719068/Prompts.txt)
+
+Step by Step on how I approached and learnt the Problem : [Challenge 17.docx](https://github.com/user-attachments/files/20719076/Challenge.17.docx)
+
+Learning Outcomes : 
+
+1. Simulating systolic sort revealed the rhythmic and pipelined nature of data flow.
+
+2. Despite its elegance for parallel hardware, systolic sorting is inefficient on CPUs.
+
+3. Python’s sorted() is vastly superior in both time complexity and practical performance.
+_________________________________________________________________________________________________________________________________________________________
+
+
 
 
 
