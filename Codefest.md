@@ -159,4 +159,29 @@ The above code is the testbench code used for behavioral simulation.
 The above image is the timing summary after running behavioral simulation. The Qnew value is around 600 (truncated and rounded down) on the console log. 
 From the waveform viewer we can calculate the Qnew value as Qnew = 0.5+0.1×(1+0.9×0.6−0.5)≈0.5+0.1×(1.04)=0.604⇒604(After scaling). This implies that the values are roughly equal. 
 
+Challenge 19! 
+
+Implement a behavioral model of a binary Leaky Integrate-and-Fire (LIF) neuron in Verilog and simulate its dynamics in response to different input scenarios.
+
+[LIF.txt](https://github.com/user-attachments/files/20722210/LIF.txt)
+
+The above code implements a binary Leaky Integrate and Fire neuron in Verilog.
+
+[tb_LIF.txt](https://github.com/user-attachments/files/20722231/tb_LIF.txt)
+
+The above code is the testbench for the binary leaky integrate and fire neuron implementation with 4 test cases. 
+
+![LIF ](https://github.com/user-attachments/assets/bd504883-d27d-4f0b-bacc-667d026f8878)
+
+The console log outputs the values for these 4 test cases from the testbench 
+
+1. Constant sub-threshold input
+2. Gradual accumulation to threshold
+3. Leakage with no input
+4. Strong input causing immediate spike
+
+
+
+
+
 
