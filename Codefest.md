@@ -180,7 +180,17 @@ The console log outputs the values for these 4 test cases from the testbench
 3. Leakage with no input
 4. Strong input causing immediate spike
 
+Challenge 20!
 
+Simulate a 4×4 resistive crossbar to demonstrate analog matrix-vector multiplication using Ohm’s and Kirchhoff’s laws. Verify output currents represent dot products between a fixed resistor matrix and an input voltage vector.
+
+[Crossbar.txt](https://github.com/user-attachments/files/20730527/Crossbar.txt)
+
+The above code is SPICE code that implements a 4 x 4 resistive crossbar 
+
+![NgSpice Output](https://github.com/user-attachments/assets/26cf9e57-34fb-45d3-b6cb-cbe55911cbf3)
+
+The above is the generated output using NGSpice 
 
 
 
