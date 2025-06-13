@@ -196,4 +196,6 @@ Challenge 21!
 
 The documentation can be found in the documentation page.
 
+Challenge 22!
 
+The documentation can be found in the documentation page.
