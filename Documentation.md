@@ -346,6 +346,19 @@ Learning Outcomes :
 4. Estimated the throughput of my hardware accelerator using Fmax and operations-per-cycle metrics.
 _________________________________________________________________________________________________________________________________________________________
 
+Challenge 19 
+
+Objective : Implement a behavioral model of a binary Leaky Integrate-and-Fire (LIF) neuron in Verilog and simulate its dynamics in response to different input scenarios.
+
+Tools Used : 
+
+LLM (ChatGpt).
+
+IDE : (Vivado). 
+
+Prompts given : 
+[Prompts.txt](https://github.com/user-attachments/files/20722102/Prompts.txt)
+
 
 
 
