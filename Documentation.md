@@ -398,6 +398,14 @@ ________________________________________________________________________________
 
 Challenge 21 
 
+Objective : To do a design iteration on the Chip Accelerator design 
+
+Documentation : [Challenge 21.docx](https://github.com/user-attachments/files/20731336/Challenge.21.docx)
+_________________________________________________________________________________________________________________________________________________________
+
+Challenge 22 
+
+
 
 
 
