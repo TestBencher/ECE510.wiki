@@ -356,8 +356,20 @@ LLM (ChatGpt).
 
 IDE : (Vivado). 
 
-Prompts given : 
-[Prompts.txt](https://github.com/user-attachments/files/20722102/Prompts.txt)
+Prompts given : [Prompts.txt](https://github.com/user-attachments/files/20722102/Prompts.txt)
+
+Step by Step on how I approached and learnt the Problem : [Challenge 19.docx](https://github.com/user-attachments/files/20722132/Challenge.19.docx)
+
+Learning Outcomes : 
+
+1. Understood the structure and operation of a binary LIF neuron.
+
+2. Modeled membrane potential with leak and threshold behavior.
+
+3. Practiced writing behavioral Verilog code using real variables (non-synthesizable).
+
+4. Simulated neuron behavior across different input patterns using Vivado's simulator.
+_________________________________________________________________________________________________________________________________________________________
 
 
 
