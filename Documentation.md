@@ -371,7 +371,32 @@ Learning Outcomes :
 4. Simulated neuron behavior across different input patterns using Vivado's simulator.
 _________________________________________________________________________________________________________________________________________________________
 
+Challenge 20 
 
+Objective : Simulate a 4×4 resistive crossbar to demonstrate analog matrix-vector multiplication using Ohm’s and Kirchhoff’s laws. Verify output currents represent dot products between a fixed resistor matrix and an input voltage vector.
+
+Tools Used : 
+
+LLM (ChatGpt).
+
+IDE : (NGSpice). 
+
+Prompts given : [Prompts.txt](https://github.com/user-attachments/files/20730490/Prompts.txt)
+
+Step by Step on how I approached and learnt the Problem : [Challenge 20.docx](https://github.com/user-attachments/files/20730497/Challenge.20.docx)
+
+Learning Outcomes : 
+
+1. Understood how resistive crossbars perform analog dot products.
+
+2. Modeled a 4×4 resistor grid as a matrix of conductances.
+
+3. Verified current summation behavior corresponding to matrix-vector multiplication.
+
+4. Used Ngspice to simulate and extract accurate analog outputs from the circuit.
+_________________________________________________________________________________________________________________________________________________________
+
+Challenge 21 
 
 
 
