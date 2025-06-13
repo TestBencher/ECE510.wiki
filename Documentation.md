@@ -405,6 +405,12 @@ ________________________________________________________________________________
 
 Challenge 22 
 
+Objective : Paper Summary on Neuromorphic Computing at Scale 
+
+Documentation : [Challenge 22.docx](https://github.com/user-attachments/files/20732626/Challenge.22.docx)
+
+
+
 
 
 
