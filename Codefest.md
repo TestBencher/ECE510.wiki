@@ -142,8 +142,21 @@ The above code implements a systolic bubble sort.
 
 ![Graph](https://github.com/user-attachments/assets/7fa3f770-0fed-44a3-9f8a-2b655e3e7e93)
 
+Challenge 18!  
 
+Transform a high-level HW design (from Challenge #15) into a physical FPGA design using Vivado, and estimate its throughput.
 
+[Challenge 18.txt](https://github.com/user-attachments/files/20721103/Challenge.18.txt)
 
+The above code is the design module. 
+
+[Testbench code.txt](https://github.com/user-attachments/files/20721113/Testbench.code.txt)
+
+The above code is the testbench code used for behavioral simulation.
+
+![Timing Summary](https://github.com/user-attachments/assets/da355b96-0d02-40e1-a73e-94cba4c709fc)
+
+The above image is the timing summary after running behavioral simulation. The Qnew value is around 600 (truncated and rounded down) on the console log. 
+From the waveform viewer we can calculate the Qnew value as Qnew = 0.5+0.1×(1+0.9×0.6−0.5)≈0.5+0.1×(1.04)=0.604⇒604(After scaling). This implies that the values are roughly equal. 
 
 
