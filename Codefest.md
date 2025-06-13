@@ -132,6 +132,17 @@ Graph :
 
 ![Larger Batch Size and Deeper Network](https://github.com/user-attachments/assets/553a35ce-f865-469d-a968-d5ce1bb85566)
 
+Challenge 17! 
+
+Implement and benchmark Bubble Sort on a Systolic Array, and analyze performance vs input size. 
+
+[Systolic bubble sort.txt](https://github.com/user-attachments/files/20719120/Systolic.bubble.sort.txt)
+
+The above code implements a systolic bubble sort.  
+
+![Graph](https://github.com/user-attachments/assets/7fa3f770-0fed-44a3-9f8a-2b655e3e7e93)
+
+
 
 
 
