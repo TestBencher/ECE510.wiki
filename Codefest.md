@@ -220,6 +220,12 @@ The output on MYSYS2 console showing the the received data as 0x3C.
 
 This console log screenshot shows the output along with the throughput and latency calculated.
 
+Challenge 26!
+
+Objective :  Summary on the EETimes BrainChip Podcast
+
+The documentation is on the documentation page.
+
 
 
 
