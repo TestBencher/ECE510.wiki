@@ -408,6 +408,42 @@ Challenge 22
 Objective : Paper Summary on Neuromorphic Computing at Scale 
 
 Documentation : [Challenge 22.docx](https://github.com/user-attachments/files/20732626/Challenge.22.docx)
+_________________________________________________________________________________________________________________________________________________________
+
+Challenge 25
+
+Objective : To design, simulate, and benchmark a simple SPI interface using Verilog and Python via the cocotb co-simulation framework. The goal was to evaluate SPI functionality and analyze system-level performance metrics like latency and throughput.
+
+Tools Used : 
+
+LLM (ChatGpt).
+
+IDE : (VSCode), (MYSYS MinGW 64).
+
+Prompts given : [Prompts.txt](https://github.com/user-attachments/files/20739347/Prompts.txt)
+
+Step by Step on how I approached and learnt the Problem : [Challenge 25.docx](https://github.com/user-attachments/files/20739350/Challenge.25.docx)
+
+Learning Outcomes : 
+
+1. Designed a working SPI slave in Verilog.
+
+2. Used cocotb to simulate signal-level communication with software.
+
+3. Handled path and environment setup in Windows using MSYS2 and venv.
+
+4. Measured performance metrics for a hardware communication protocol.
+
+5. Gained experience with:
+
+   a. iverilog, make, cocotb, GTKWave
+
+   b. Virtual environments and pip management
+
+   c. Debugging build tools and waveform timing
+_________________________________________________________________________________________________________________________________________________________
+
+
 
 
 
