@@ -199,3 +199,27 @@ The documentation can be found in the documentation page.
 Challenge 22!
 
 The documentation can be found in the documentation page.
+
+Challenge 25!
+
+To design, simulate, and benchmark a simple SPI interface using Verilog and Python via the cocotb co-simulation framework. The goal was to evaluate SPI functionality and analyze system-level performance metrics like latency and throughput.
+
+[Spi_test.txt](https://github.com/user-attachments/files/20739294/Spi_test.txt)
+
+The above code is the python code for the coctb + verilog co simulation.
+
+[Spi_test.txt](https://github.com/user-attachments/files/20739306/Spi_test.txt)
+
+The above code is the verilog module. 
+
+![Cocotb+Verilog ](https://github.com/user-attachments/assets/1a04cdc8-c81d-4045-9b0c-a44d332f80cf)
+
+The output on MYSYS2 console showing the the received data as 0x3C.
+
+![Spi throughput and Latency](https://github.com/user-attachments/assets/a35e9282-403c-4336-b5f7-6ab9e8758f60)
+
+This console log screenshot shows the output along with the throughput and latency calculated.
+
+
+
+
