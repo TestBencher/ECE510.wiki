@@ -443,6 +443,13 @@ Learning Outcomes :
    c. Debugging build tools and waveform timing
 _________________________________________________________________________________________________________________________________________________________
 
+Challenge 26 
+
+Objective : Summary on the EETimes BrainChip Podcast.
+
+Documentation : [Challenge 26.docx](https://github.com/user-attachments/files/20742854/Challenge.26.docx)
+_________________________________________________________________________________________________________________________________________________________
+
 
 
 
