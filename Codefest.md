@@ -254,7 +254,9 @@ To model a memristor based on the Biolek formulation and simulate its nonlinear 
 
 The above code plots the memristor IV hysteresis curve.
 
+![Memristor Hysteresis](https://github.com/user-attachments/assets/06e44084-aece-4d20-8a73-74873a3bb0e5)
 
+This is the plot of the graph at dynamic frequencies.
 
 
 
