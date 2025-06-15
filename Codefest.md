@@ -222,9 +222,33 @@ This console log screenshot shows the output along with the throughput and laten
 
 Challenge 26!
 
-Objective :  Summary on the EETimes BrainChip Podcast
+Summary on the EETimes BrainChip Podcast
 
 The documentation is on the documentation page.
+
+Challenge 27!
+
+The goal was to test a custom SPI slave module from Challenge 25, using Cocotb, ensure correctness through assertion-based checking, compare outputs with a software reference model, and evaluate latency and throughput performance.
+
+[Spi_test.txt](https://github.com/user-attachments/files/20742986/Spi_test.txt)
+
+The above code is the python code for SPI functionality test using cocotb.
+
+[Spi_test.txt](https://github.com/user-attachments/files/20742989/Spi_test.txt)
+
+The above code is the verilog code where SPI acts as a slave.
+
+![Challenge27](https://github.com/user-attachments/assets/2bd73dff-280e-4d24-90a1-b935fe5a6bc9)
+
+The output of the 20 test cases on the console log.
+
+![Challenge 27](https://github.com/user-attachments/assets/b28ce193-0267-4dc5-a80d-2c86de22eb7c)
+
+The output on the waveform viewer using gtkwave.
+
+
+
+
 
 
 
