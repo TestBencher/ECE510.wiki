@@ -246,8 +246,13 @@ The output of the 20 test cases on the console log.
 
 The output on the waveform viewer using gtkwave.
 
+Challenge 28!
 
+To model a memristor based on the Biolek formulation and simulate its nonlinear I-V characteristics under sinusoidal input. A key goal is to visualize the pinched hysteresis loop that characterizes memristive behavior, especially under dynamic frequency variation.
 
+[Memristor.txt](https://github.com/user-attachments/files/20743729/Memristor.txt)
+
+The above code plots the memristor IV hysteresis curve.
 
 
 
