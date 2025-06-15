@@ -450,7 +450,32 @@ Objective : Summary on the EETimes BrainChip Podcast.
 Documentation : [Challenge 26.docx](https://github.com/user-attachments/files/20742854/Challenge.26.docx)
 _________________________________________________________________________________________________________________________________________________________
 
+Challenge 27 
 
+Objective : The goal was to test a custom SPI slave module from Challenge 25, using Cocotb, ensure correctness through assertion-based checking, compare outputs with a software reference model, and evaluate latency and throughput performance.
+
+Tools Used : 
+
+LLM (ChatGpt).
+
+IDE : (VSCode), (MYSYS MinGW 64).
+
+Prompts given : [Prompts.txt](https://github.com/user-attachments/files/20742982/Prompts.txt)
+
+Step by Step on how I approached and learnt the Problem : [Challenge 27.docx](https://github.com/user-attachments/files/20742983/Challenge.27.docx)
+
+Learning Outcomes : 
+
+1. Understood the distinction between verification (correct implementation) and validation (correct intent).
+
+2. Learned how to integrate Cocotb with Verilog designs in a portable environment (MSYS2 MinGW64).
+
+3. Practiced constrained-random test generation and assertion-based checking.
+
+4. Explored waveform debugging using GTKWave to inspect timing and signal propagation.
+
+5. Gained experience in benchmarking hardware blocks by measuring simulation-based performance metrics.
+_________________________________________________________________________________________________________________________________________________________
 
 
 
