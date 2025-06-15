@@ -477,6 +477,25 @@ Learning Outcomes :
 5. Gained experience in benchmarking hardware blocks by measuring simulation-based performance metrics.
 _________________________________________________________________________________________________________________________________________________________
 
+Challenge 28
+
+Objective : To model a memristor based on the Biolek formulation and simulate its nonlinear I-V characteristics under sinusoidal input. A key goal is to visualize the pinched hysteresis loop that characterizes memristive behavior, especially under dynamic frequency variation.
+
+Tools Used : 
+
+LLM (ChatGpt).
+
+IDE : (VSCode).
+
+Prompts given : [Prompts.txt](https://github.com/user-attachments/files/20743699/Prompts.txt)
+
+Step by Step on how I approached and learnt the Problem : [Challenge  28.docx](https://github.com/user-attachments/files/20743701/Challenge.28.docx)
+
+Learning Outcomes : 
+
+1. Gained knowledge on modeling nonlinear, state-dependent devices.
+
+2. Understood the impact of input waveform frequency on memristive behavior.
 
 
 
